@@ -37,6 +37,10 @@ public class ControllerMatematica {
     public double calcularHipotenusa(double catetoA, double catetoB){
         return Math.sqrt(Math.pow(catetoA,2)+ Math.pow(catetoB,2));
     }
+    public int convertirDiasAMinutos(int dias){
+        return dias * 24 * 60;
+    }
+    
     }
     
 
