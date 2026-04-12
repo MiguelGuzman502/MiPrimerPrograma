@@ -6,18 +6,23 @@ package org.miguelguzman.controller;
  * @author informatica
  */
 public class ControllerMatematica {
-    /**
-     *
-     * @param horas
-     * @param costo
-     * @param totalSalrio
-     * @return
-     */
+   
     public static double  calcularSalario(int horas, double costo, double totalSalrio) {
         return horas * costo;
-     
+        
+     }
+    public double calcularAreaTriangulo(int base, int altura){
+        double area;
+        area = (base * altura)/2;
+        return area;
     }
     
-}
+    public double promedio(int nota1, int nota2, int nota3){
+        return (nota1+nota2+nota3)/3;
+    }
+    
+    
+    
+    }
     
 
