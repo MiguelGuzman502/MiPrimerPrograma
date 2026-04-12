@@ -40,6 +40,10 @@ public class ControllerMatematica {
     public int convertirDiasAMinutos(int dias){
         return dias * 24 * 60;
     }
+    public int calcularResto(int dividendo, int divisor){
+        return dividendo % divisor;
+    }
+    
     
     }
     
