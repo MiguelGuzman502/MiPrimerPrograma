@@ -27,6 +27,11 @@ public class ControllerMatematica {
         return farenheigt;
     }
     
+    public double calcularPerimetroCircular(double radio){
+        return 2 * Math.PI * radio;
+    }
+    
+    
     }
     
 
