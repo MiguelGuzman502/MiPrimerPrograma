@@ -44,7 +44,9 @@ public class ControllerMatematica {
         return dividendo % divisor;
     }
     
-    
+    public int elevarAlcubo(int numero){
+        return (int) Math.pow(numero,3);
+    }
     }
     
 
